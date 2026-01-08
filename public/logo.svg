@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Stylized X logo - white on black background -->
+  <!-- Top-left to bottom-right: thick single stroke -->
+  <line x1="16" y1="16" x2="48" y2="48" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <!-- Top-right to bottom-left: double/outlined stroke -->
+  <path d="M 48 16 L 16 48" stroke="white" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M 48 16 L 16 48" stroke="black" stroke-width="2" stroke-linecap="round" fill="none"/>
+</svg>

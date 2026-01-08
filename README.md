@@ -1,36 +1,105 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ocean - App Tokenization Platform
+
+A modern web platform for turning apps into companies with tokens. Built with Next.js 14, Tailwind CSS, and Framer Motion.
+
+## Features
+
+- 🎨 Beautiful dark UI with deep blue accents
+- 📱 Fully responsive design (mobile, tablet, desktop)
+- ⚡ Smooth animations with Framer Motion
+- 🔍 Search and filter apps by category
+- 📊 Featured apps horizontal scroll
+- 💰 Token information display with price changes
+- 🎯 Category filtering (gaming, AI, utility, social, DeFi, NFT)
+
+## Tech Stack
+
+- **Next.js 14** (App Router)
+- **TypeScript**
+- **Tailwind CSS v4**
+- **Framer Motion** (animations)
+- **Lucide React** (icons)
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the app.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Color Palette
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Background: `#000000` (Pure black)
+- Cards: `#08080c` (Very dark)
+- Borders: `#0d0d14` (Dark)
+- Main Blue: `#020486`
+- Bright Blue: `#4a4eff`
+- White: `#ffffff`
+- Gray: `#a0a0a0`
+- Dark Gray: `#606060`
+- Green (up): `#00ff88`
+- Red (down): `#ff3333`
 
-## Learn More
+## Fonts
 
-To learn more about Next.js, take a look at the following resources:
+- **Inter** - Regular text
+- **JetBrains Mono** - Numbers, prices, token symbols
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+/app
+  page.tsx           # Main explore page
+  layout.tsx         # Root layout with fonts
+  globals.css        # Global styles and colors
 
-## Deploy on Vercel
+/components
+  Navbar.tsx         # Top navigation bar
+  AnnouncementBar.tsx # Dismissible announcement banner
+  FeaturedApps.tsx   # Horizontal scroll featured section
+  FilterBar.tsx      # Tabs, search, filters
+  AppCard.tsx        # Individual app card component
+  AppGrid.tsx        # Grid layout for app cards
+  CategoryPill.tsx   # Category filter button
+  SortDropdown.tsx   # Sort dropdown menu
+  Badge.tsx          # Badge component (NEW, FEATURED, IPO)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+/lib
+  mock-data.ts       # Mock app data
+  utils.ts           # Helper functions
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Components
+
+### AppCard
+Displays app information including:
+- Logo and badges
+- Name and description
+- Builder address/ENS
+- Engagement stats (likes, users)
+- Token information (symbol, market cap, volume, change %)
+- Social links
+
+### FeaturedApps
+Horizontal scrolling section showcasing featured apps with larger cards.
+
+### FilterBar
+- Tab switching (projects/apps)
+- Search functionality
+- Sort dropdown (what's hot, newest, top treasury, etc.)
+- Category pills for filtering
+
+## License
+
+MIT
