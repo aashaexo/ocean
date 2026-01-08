@@ -39,6 +39,7 @@ export default function AppCard({ app, index = 0 }: AppCardProps) {
               height={48}
               className="w-full h-full object-contain p-1.5"
               onError={() => setLogoError(true)}
+              unoptimized
             />
           ) : (
             <span className="text-white font-bold text-lg uppercase" style={{ fontFamily: "var(--font-mono)" }}>

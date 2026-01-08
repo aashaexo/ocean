@@ -55,6 +55,7 @@ export default function FeaturedApps({ apps }: FeaturedAppsProps) {
                     height={64}
                     className="w-full h-full object-contain p-2"
                     onError={() => setLogoErrors(prev => ({ ...prev, [app.id]: true }))}
+                    unoptimized
                   />
                 ) : (
                   <span className="text-white font-bold text-xl uppercase" style={{ fontFamily: "var(--font-mono)" }}>
